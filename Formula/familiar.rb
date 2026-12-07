@@ -1,26 +1,26 @@
 class Familiar < Formula
   desc "Autonomous Claude chat bot daemon for seance rooms"
   homepage "https://github.com/no-way-labs/cauldron"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.3.0/familiar-macos-aarch64.tar.gz"
-      sha256 "1a19f49fa324417d30779f7eddcc95a5738d8dbad85af6482b797830b6719070"
+      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.4.0/familiar-macos-aarch64.tar.gz"
+      sha256 "3f1fc869903fb3db037e0541938892c92b63f9c53384da06656628fd7cf93cb7"
     else
-      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.3.0/familiar-macos-x86_64.tar.gz"
-      sha256 "f6cbeb68b93e8f59071833096010f7c011f257bbd726bc07a47943933d292b00"
+      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.4.0/familiar-macos-x86_64.tar.gz"
+      sha256 "6c3db2d46fcb51988586f6c5a9d147857edf4e31fc8a65b272c96da78e8f3bc0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.3.0/familiar-linux-aarch64.tar.gz"
-      sha256 "87e731cae94197fc6717ad737d3ea170edd689b0550f3acb076b3ef6a7c2c81b"
+      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.4.0/familiar-linux-aarch64.tar.gz"
+      sha256 "fc7ff308fd5c7e8b066ac7362b91400aa99b85571ccb301e9f1bde32f4efd455"
     else
-      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.3.0/familiar-linux-x86_64.tar.gz"
-      sha256 "139a4106dfc3c9debd925401f72f11324010c00bcf90c3a2c4df278adb02b46f"
+      url "https://github.com/no-way-labs/cauldron/releases/download/familiar-v0.4.0/familiar-linux-x86_64.tar.gz"
+      sha256 "96a3f179a81f5a0e609508320475907e36c1a8924d55691b2b8f4e6cd022f5e2"
     end
   end
 
